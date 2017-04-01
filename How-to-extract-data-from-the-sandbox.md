@@ -25,7 +25,7 @@ export RADICAL_PILOT_DBURL=mongodb://144.76.72.175/alessio
 
 # Launching of the script
 
-python script.py <path of the folder with the experiments>
+python script.py \<path of the folder with the experiments\>
 
 # Output
 A single output file will be generated. The file will be named with the path that is used as argument and will have the extension "csv".
