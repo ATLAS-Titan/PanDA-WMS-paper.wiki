@@ -67,6 +67,10 @@ Once the files have been copied, the entry 'PathFiles' in run.json must be chang
 
 python dispatcher.py <# Titan's nodes> <# AthenaMP> <walltime> <simulation file>
 
+the sandbox with all the data is written in the path specified in 'PathFiles'.
+Data can be extracted by using the instructions in \[Extract data](https://github.com/ATLAS-Titan/PanDA-WMS-paper/wiki/How-to-extract-data-from-the-sandbox)
+
+
 
 
 
