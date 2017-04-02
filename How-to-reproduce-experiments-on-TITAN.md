@@ -71,8 +71,9 @@ where < simulation file > can be 'etc/input_16' for a simulation of 16 events or
  
 ## Output and processing data
 
-the sandbox with all the data is written in the path specified in 'PathFiles'.
-Data can be extracted by using the instructions in \[Extract data](https://github.com/ATLAS-Titan/PanDA-WMS-paper/wiki/How-to-extract-data-from-the-sandbox)
+The output consists in sandbox that will contain all the logs of the execution and the output files of AthenaMP. The sandbox will be written in the path specified in 'PathFiles'.
+
+Once sandboxes have been collected, they can be put inside a folder and the same data used for the experiments can be extracted by using the instructions in \[Extract data](https://github.com/ATLAS-Titan/PanDA-WMS-paper/wiki/How-to-extract-data-from-the-sandbox)
 
 
 
