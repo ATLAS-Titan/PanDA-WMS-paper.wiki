@@ -42,9 +42,24 @@
 
 ## Download of the code
 
-`git clone https://github.com/ATLAS-Titan/misc/`
+`git clone https://github.com/AA919/Experiments-ATLAS-paper`
 
+## Copy input file on Lustre shared filesystem
 
+AthenaMP requires some input files. This files are contained in 'filePandaExp' and must be copied in a folder that is accessible from Titan's worker nodes. Usually this is possible in the personal project area that ORNL makes available on Lustre.
+We suggest to copy the files by following a procedure similar to:
+```bash
+cd Experiments-ATLAS-paper
+cp -r filePandaExp /lustre/atlas2/csc108/scratch/aleang9/filePandaExp
+``` 
+where '/lustre/atlas2/csc108/scratch/aleang9/' is substituted with the personal user area.
+
+Once the files have been copied, the entry 'PathFiles' in run.json must be changed accordingly.
+
+## Setting the personal project on TITAN. 
+
+1. Open config.json
+2. Modify the entry 'project' with the name of a project that you are allowed to use on Titan
 
 **Launch the experiment**
 
