@@ -46,10 +46,17 @@
 
 ## Copy input file on Lustre shared filesystem
 
-AthenaMP requires some input files. This files are contained in 'filePandaExp' and must be copied in a folder that is accessible from Titan's worker nodes. Usually this is possible in the personal project area that ORNL makes available on Lustre.
+AthenaMP requires some input files. This files can be download at the following link: 
+
+http://jmp.sh/vOBrUy1
+
+They must be copied in a folder that is accessible from Titan's worker nodes. Usually this is possible in the personal project area that ORNL makes available on Lustre.
+The archive must be decompressed
+```bash
+ tar -xf files.tar
+```
 We suggest to copy the files by following a procedure similar to:
 ```bash
-cd Experiments-ATLAS-paper
 cp -r filePandaExp /lustre/atlas2/csc108/scratch/aleang9/filePandaExp
 ``` 
 where '/lustre/atlas2/csc108/scratch/aleang9/' is substituted with the personal user area.
