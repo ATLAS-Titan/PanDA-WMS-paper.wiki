@@ -1,19 +1,18 @@
 # Titan batch queue 
 
-The final aim of this section is to investigate TITAN's batch queue. To do this, we firstly characterize users' requests (a.k.a. the size the jobs in terms of **number of nodes** and **wall-time**) and secondly look at TITAN's response (a.k.a. **queue time**).
+The final aim of this section is to investigate TITAN's batch queue. To do this, we firstly characterize the jobs of users (a.k.a. the size the jobs in terms of **number of nodes** and **wall-time**) and secondly we look at TITAN's response (a.k.a. **queue time**).
 
-The following data has been extracted directly from TITAN's log files. These files contains records that reflects the so called ``wiki format'' of Moab accounting.
+The following data has been extracted directly from TITAN's log files. These files contain records that reflects the so called ``wiki format'' of Moab accounting.
 We refer to [Moab accounting guide](http://docs.adaptivecomputing.com/mwm/archive/6-0/16.3.3workloadtrace.php) for further detail.
 
-Since we were interested in batch queue, we selected only the records that belong to such queue (thus debug and killable have been ignored). Furthermore, since we were not interested in the behaviour of users with extra privileges, we excluded from the data collection all the records in which job sizes do not fit the limits indicated in TITAN's official user guide [User guide](https://www.olcf.ornl.gov/kb_articles/titan-scheduling-policy/). As last, we excluded those jobs that are marked with the flag "RESTARTABLE" because we observed that their duration can exceed the wall-time.
-In the future, we plan to remove also those records that belong to backfill submission mode. 
+Since we were interested in batch queue, we selected only the records that belong to such queue (thus ''debug'' and ''killable'' have been ignored). Furthermore, since we were not interested in the behaviour of users with special privileges, we excluded from the data collection all those records having job sizes that do not fit the limits indicated in TITAN's official user guide [User guide](https://www.olcf.ornl.gov/kb_articles/titan-scheduling-policy/). As last, we excluded those jobs that are marked with the flag "RESTARTABLE" because we observed that their duration can exceed the wall-time.
 
 We considered a time interval that goes from 2016-06-01 to 2017-01-15. We read a total number of records equal to **3662110** from which we were able to extract information about **14395** different jobs (~65.91 jobs per day on average).
 These jobs were distributed on the bins as depicted in the plot below
 
 ![Distribution of jobs on the bin](https://github.com/AA919/Atlas/blob/master/TitanMoabLogs/data/2017-01-20/plots/NumJobsBin.gif)  
 
-Punctual values are the following:
+The punctual values are:
 * First bin: 9
 * Second bin:96
 * Third bin: 261
@@ -29,7 +28,7 @@ In order to provide a hint about the sparsity of the request, we provide the fre
 
 ![Frequency of job as function of nodes](https://github.com/AA919/Atlas/blob/master/TitanMoabLogs/data/2017-01-20/plots/NumJobs.gif) 
 
-The plot underlines the decay of job requests while increasing the number of nodes but it also points out how the support of the distribution is compact until ~1000 nodes. Then, the support of the distribution becomes extremely sparse. In other words for small job sizes, users tend to have a random behavior whereas large jobs show determinism.
+The plot underlines the decay of job requests while increasing the number of nodes but it also points out how the support of the distribution is compact until ~1000 nodes. Then, the support of the distribution becomes extremely sparse. In other words, for small job sizes users tend to have a random behavior whereas large jobs show determinism.
 
 In order to put the number of nodes in relation with the wall-time, we provide a plot that depicts the average wall-time as function of the number of nodes.
 
